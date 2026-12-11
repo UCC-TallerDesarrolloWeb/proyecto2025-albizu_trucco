@@ -1,7 +1,7 @@
 import HeaderComponent from '@components/HeaderComponent';
 import FlightSearch from '@components/BusquedadeVuelos';
 import ModalInfo from '@components/ModalInfo';
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import '@styles/_layout.scss';
 
 
@@ -19,11 +19,6 @@ function Home() {
     const handleInfoModalClose = () => {
         setInfoModalVisible(false);
     };
-
-    useEffect(() => {
-        console.log("Componente Home cargado. Ejecutando lógica de inicialización (React useEffect).");
-
-    }, []);
 
     return (
         <div className="body1">

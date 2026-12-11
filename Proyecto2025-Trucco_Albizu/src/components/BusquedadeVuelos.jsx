@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { horaRandom, precioBasePara } from './Vueloutils';
+import { horaRandom, precioBasePara } from '@components/Vueloutils';
 import { getAeropuertos } from '@api/apiService.js';
 import lupaImg from '@assets/lupa.png';
 import Button from '@components/componente generico/Button';

@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { useAuth } from './authlogicas'; 
-import AuthModal from './Authmodal'; 
+import { useAuth } from '@components/authlogicas'; 
+import AuthModal from '@components/Authmodal'; 
 import Button from '@components/componente generico/Button';
 import profileImg from '@assets/Perfil.png'; 
 import logoImg from '@assets/Logo AM.png'; 

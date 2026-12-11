@@ -109,16 +109,20 @@ const dialogo = (texto) => {
   if (m && t && ok) {
     t.textContent = texto;
     m.classList.remove("hidden");
-    const close = () => {
-      m.classList.add("hidden");
-      ok.removeEventListener("click", close);
-    };
-    ok.addEventListener("click", close);
     ok.focus();
   } else {
     alert(texto);
   }
 };
+
+/**
+ * Cierra el diálogo informativo.
+ * (Se llama desde el HTML: onclick="cerrarDialogo()")
+ * @method cerrarDialogo
+ * @return {void}
+ */
+window.cerrarDialogo = () =>
+  document.getElementById("modal-info")?.classList.add("hidden");
 
 // ================== Autenticación ==================
 

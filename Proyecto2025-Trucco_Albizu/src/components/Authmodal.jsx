@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useAuth } from './authlogicas';
+import { useAuth } from '@components/authlogicas';
 import { soloLetras } from '@utils/validators';
 import Button from '@components/componente generico/Button';
 import '@styles/_modal.scss';

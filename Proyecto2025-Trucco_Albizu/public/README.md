@@ -3,7 +3,7 @@ Estructura de Proyecto Taller de Desarrollo Web - 2025
 
 # AM Viajes
 **Autores:** Augusto Albizu, Mariano Trucco  
-**GitHub Pages:** [https://ucc-tallerdesarrolloweb.github.io/proyecto2025-albizu_trucco/](#)  
+**GitHub Pages:** [Ver página](https://ucc-tallerdesarrolloweb.github.io/proyecto2025-albizu_trucco/Proyecto2025-Trucco_Albizu/public/HTML-CSS-Js/index.html)  
 **Descripción:** Busca y compra de vuelos (origen/destino, fechas, pasajeros) con emisión de pasaje simulado.
 
 ## Índice
