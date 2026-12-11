@@ -53,28 +53,25 @@ function HeaderComponent({ showInfoModal }) {
             <nav className="auth">
                 {!isLoggedIn ? (
                     <>
-                        <Button id="btnAbrirLogin" variant="ghost" onClick={openLogin}>
+                        <Button variant="ghost" onClick={openLogin}>
                             Iniciar sesión
                         </Button>
-                        <Button id="btnAbrirRegistro" onClick={openRegister}>
+                        <Button onClick={openRegister}>
                             Registrarse
                         </Button>
                     </>
                 ) : (
-                    <div className="perfil-menu" id="perfilMenu">
+                    <div className="perfil-menu">
                         <div className="perfil-icono">
                             <img
                                 src={profileImg}
                                 alt="Perfil"
-                                id="perfilBtn"
                                 onClick={togglePerfilDropdown}
                             />
                             <div 
-                                id="perfilDropdown" 
                                 className={`perfil-dropdown ${isProfileDropdownOpen ? '' : 'hidden'}`}
                             >
                                 <Button
-                                    id="btnCerrarSesion"
                                     variant="ghost"
                                     onClick={handleLogout}
                                 >

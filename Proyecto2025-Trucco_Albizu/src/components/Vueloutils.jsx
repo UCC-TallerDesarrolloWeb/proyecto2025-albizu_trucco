@@ -12,7 +12,7 @@ export const fmtUSD = new Intl.NumberFormat("es-AR", {
  * @param {string} hhmm - Hora en formato "HH:MM".
  * @return {number} Minutos desde las 00:00 (NaN si no es válida).
  */
-export const toMinutes = (hhmm) => {
+const toMinutes = (hhmm) => {
     if (!hhmm || typeof hhmm !== "string") return Number.NaN;
     const [hStr = "", mStr = ""] = hhmm.split(":");
     const h = Number.parseInt(hStr, 10);

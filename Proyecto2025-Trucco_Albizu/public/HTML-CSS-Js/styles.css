@@ -48,7 +48,8 @@ body.body2 {
   justify-content: center;
 }
 
-.logo img {
+.logo img,
+.logo3 img {
   width: 200px;
   height: auto;
   object-fit: contain;
@@ -150,12 +151,6 @@ body.body2 {
   gap: 8px;
 }
 
-.actions {
-  grid-column: -1;
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 4px;
-}
 .btn {
   padding: 10px 14px;
   border-radius: 12px;
@@ -223,18 +218,6 @@ body.body2 {
   background: var(--blanco);
   font-size: 16px;
   padding: 2px 4px;
-}
-
-.qty {
-  display: inline-block;
-  min-width: 22px;
-  padding: 2px 6px;
-  margin-left: 6px;
-  border: 1px solid #ddd;
-  border-radius: 999px;
-  font-size: 12px;
-  text-align: center;
-  background: #f7f7f7;
 }
 
 .value {
@@ -386,12 +369,6 @@ body.body3 {
   background-attachment: fixed;
 }
 
-.logo3 img {
-  width: 200px;
-  height: auto;
-  object-fit: contain;
-  display: block;
-}
 .tarjeta-pasaje {
   position: relative;
   background: rgba(255, 255, 255, 0.9);
@@ -419,11 +396,6 @@ body.body3 {
 .pasaje-header h2 {
   font-family: "SUSE Mono", monospace;
   color: #333;
-}
-
-.logo-empresa {
-  width: 80px;
-  height: auto;
 }
 
 .pasaje-info p {
@@ -531,18 +503,12 @@ body.body3 {
     transform: scale(0.9);
   }
 
-  .body2 .container {
-    min-width: 200px;
-  }
-  .body2 #lista-vuelos,
-  .body2 .tarjeta-vuelo {
-    width: 200px;
-    min-width: 200px;
-  }
-
+  .body2 .container,
   .body3 .container {
     min-width: 200px;
   }
+  .body2 #lista-vuelos,
+  .body2 .tarjeta-vuelo,
   .body3 .tarjeta-pasaje {
     width: 200px;
     min-width: 200px;

@@ -200,13 +200,6 @@
   gap: 8px;
 }
 
-.actions {
-  grid-column: -1;
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 4px;
-}
-
 .msg {
   grid-column: 1 / -1;
   margin: 0;
@@ -266,18 +259,6 @@
     font-size: 16px;
     padding: 2px 4px;
   }
-}
-
-.qty {
-  display: inline-block;
-  min-width: 22px;
-  padding: 2px 6px;
-  margin-left: 6px;
-  border: 1px solid #ddd;
-  border-radius: 999px;
-  font-size: 12px;
-  text-align: center;
-  background: #f7f7f7;
 }
 
 .value {

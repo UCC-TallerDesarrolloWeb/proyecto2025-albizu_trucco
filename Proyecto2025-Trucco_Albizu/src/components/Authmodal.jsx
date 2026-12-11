@@ -47,12 +47,10 @@ function AuthModal({ type, onClose, showInfoModal }) {
     const userLabel = type === 'login' ? 'Usuario' : 'Nuevo usuario';
     const confirmButtonText = type === 'login' ? 'Entrar' : 'Registrar';
     const idPrefix = type === 'login' ? 'login' : 'reg';
-    const confirmButtonId = type === 'login' ? 'btnLoginConfirmar' : 'btnRegisterConfirmar';
-    const closeButtonId = type === 'login' ? 'btnLoginCerrar' : 'btnRegisterCerrar';
 
 
     return (
-       <div id={`modal-${type}`} className="modal" aria-modal="true" role="dialog">
+       <div className="modal" aria-modal="true" role="dialog">
             <div className="modal-content">
                 <h3>{title}</h3>
 
@@ -78,16 +76,14 @@ function AuthModal({ type, onClose, showInfoModal }) {
                 />
                 
                 <Button
-                    id={confirmButtonId}
                     variant="primary"
                     onClick={handleSubmit}
                 >
                     {confirmButtonText}
                 </Button>
                 
-                <Button 
-                    id={closeButtonId} 
-                    variant="ghost" 
+                <Button
+                    variant="ghost"
                     onClick={onClose}
                 >
                     Cerrar

@@ -226,7 +226,7 @@ function FlightSearch({ showInfoModal }) {
         setIsDropdownOpen(false);
     };
 
-    const updatePassengerCount = (type, delta, showInfoModal) => {
+    const updatePassengerCount = (type, delta) => {
         setPasajeros(prev => {
             const newValue = prev[type] + delta;
             const minAdultos = type === 'adultos' ? 1 : 0;
@@ -391,7 +391,6 @@ function FlightSearch({ showInfoModal }) {
 
     return (
         <form
-            id="buscador"
             className="buscador-wrap"
             noValidate
             onSubmit={handleSearchSubmit} 
@@ -421,12 +420,12 @@ function FlightSearch({ showInfoModal }) {
                         <div className="passenger-group">
                             <span>Adultos <br /><small>(&gt; 12 años)</small></span>
                             <div className="counter">
-                                <button type="button" className="minus" onClick={() => updatePassengerCount('adultos', -1, showInfoModal)}>-</button>
-                                <span className="value" id="adultos" data-min="1">{pasajeros.adultos}</span>
+                                <button type="button" className="minus" onClick={() => updatePassengerCount('adultos', -1)}>-</button>
+                                <span className="value">{pasajeros.adultos}</span>
                                 <button 
                                     type="button" 
                                     className="plus" 
-                                    onClick={() => updatePassengerCount('adultos', 1, showInfoModal)}
+                                    onClick={() => updatePassengerCount('adultos', 1)}
                                     disabled={totalPasajeros >= MAX_PASAJEROS}
                                 >+</button>
                             </div>
@@ -435,12 +434,12 @@ function FlightSearch({ showInfoModal }) {
                         <div className="passenger-group">
                             <span>Niños<br /><small>(2-11 años)</small></span>
                             <div className="counter">
-                                <button type="button" className="minus" onClick={() => updatePassengerCount('ninos', -1, showInfoModal)}>-</button>
-                                <span className="value" id="ninos" data-min="0">{pasajeros.ninos}</span>
+                                <button type="button" className="minus" onClick={() => updatePassengerCount('ninos', -1)}>-</button>
+                                <span className="value">{pasajeros.ninos}</span>
                                 <button 
                                     type="button" 
                                     className="plus" 
-                                    onClick={() => updatePassengerCount('ninos', 1, showInfoModal)}
+                                    onClick={() => updatePassengerCount('ninos', 1)}
                                     disabled={totalPasajeros >= MAX_PASAJEROS}
                                 >+</button>
                             </div>
@@ -449,12 +448,12 @@ function FlightSearch({ showInfoModal }) {
                         <div className="passenger-group">
                             <span>Bebés <br /><small>(&lt; 2 años)</small></span>
                             <div className="counter">
-                                <button type="button" className="minus" onClick={() => updatePassengerCount('bebes', -1, showInfoModal)}>-</button>
-                                <span className="value" id="bebes" data-min="0">{pasajeros.bebes}</span>
+                                <button type="button" className="minus" onClick={() => updatePassengerCount('bebes', -1)}>-</button>
+                                <span className="value">{pasajeros.bebes}</span>
                                 <button 
                                     type="button" 
                                     className="plus" 
-                                    onClick={() => updatePassengerCount('bebes', 1, showInfoModal)}
+                                    onClick={() => updatePassengerCount('bebes', 1)}
                                     disabled={totalPasajeros >= MAX_PASAJEROS}
                                 >+</button>
                             </div>
@@ -466,7 +465,7 @@ function FlightSearch({ showInfoModal }) {
                             </p>
                         )}
 
-                        <Button type="button" id="cerrarDropdown" onClick={handleClosePasajeros}>
+                        <Button type="button" onClick={handleClosePasajeros}>
                             Aceptar
                         </Button>
                     </div>
@@ -517,7 +516,6 @@ function FlightSearch({ showInfoModal }) {
 
                 <button
                     type="button"
-                    id="swap"
                     className="swap"
                     title="Intercambiar"
                     aria-label="Intercambiar"
@@ -596,7 +594,7 @@ function FlightSearch({ showInfoModal }) {
                     />
                 </div>
 
-                <div className={`field ${soloIda ? 'hidden' : ''}`} id="groupVuelta">
+                <div className={`field ${soloIda ? 'hidden' : ''}`}>
                     <label className="suse-mono fechaVuelta" htmlFor="fechaVuelta">Fecha vuelta</label>
                     <input 
                         id="fechaVuelta" 
@@ -610,10 +608,9 @@ function FlightSearch({ showInfoModal }) {
                     />
                 </div>
                 
-                <input type="hidden" name="pasajeros" id="pasajeros" value={totalPasajeros} />
-                <p id="msg" className="msg" aria-live="polite">{message}</p>
+                <p className="msg" aria-live="polite">{message}</p>
                 
-                <button className="btn-lupa" id="btnBuscar" type="submit">
+                <button className="btn-lupa" type="submit">
                     <img src={lupaImg} alt="Buscar" />
                 </button>
             </div>

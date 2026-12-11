@@ -78,7 +78,7 @@ function TicketPage() {
             </header>
 
             <main className="container">
-                <div id="pasaje" className="tarjeta-pasaje">
+                <div className="tarjeta-pasaje">
                     <div className="overlay-fondo"></div>
 
                     <div className="pasaje-contenido">
@@ -87,29 +87,29 @@ function TicketPage() {
                         </div>
 
                         <div className="pasaje-info">
-                            <p><strong>Nombre:</strong> <span id="nombreUsuario">{sesion}</span></p>
-                            <p><strong>Aerolínea:</strong> <span id="aerolinea">{vuelo.aerolinea}</span></p>
-                            <p><strong>Pasajeros: </strong><span id="pasajeros">{textoPasajeros}</span></p>
+                            <p><strong>Nombre:</strong> <span>{sesion}</span></p>
+                            <p><strong>Aerolínea:</strong> <span>{vuelo.aerolinea}</span></p>
+                            <p><strong>Pasajeros: </strong><span>{textoPasajeros}</span></p>
                             <hr />
 
-                            <p><strong>Origen:</strong> <span id="origenTxt">{vuelo.origen}</span></p>
-                            <p><strong>Destino:</strong> <span id="destinoTxt">{vuelo.destino}</span></p>
-                            <p><strong>Fecha ida:</strong> <span id="fechaIdaTxt">{vuelo.fechaIda}</span></p>
-                            <p><strong>Hora ida:</strong> <span id="horaIdaTxt">{vuelo.horaSalida}</span></p>
+                            <p><strong>Origen:</strong> <span>{vuelo.origen}</span></p>
+                            <p><strong>Destino:</strong> <span>{vuelo.destino}</span></p>
+                            <p><strong>Fecha ida:</strong> <span>{vuelo.fechaIda}</span></p>
+                            <p><strong>Hora ida:</strong> <span>{vuelo.horaSalida}</span></p>
 
                             {vuelo.esIdaYVuelta && (
-                                <div id="bloqueVuelta"><hr />
-                                    <p><strong>Origen:</strong> <span id="origenVueltaTxt">{vuelo.destino}</span></p>
-                                    <p><strong>Destino:</strong> <span id="destinoVueltaTxt">{vuelo.origen}</span></p>
-                                    <p><strong>Fecha vuelta:</strong> <span id="fechaVueltaTxt">{vuelo.fechaVuelta}</span></p>
-                                    <p><strong>Hora vuelta:</strong> <span id="horaVueltaTxt">{vuelo.horaVuelta}</span></p>
+                                <div><hr />
+                                    <p><strong>Origen:</strong> <span>{vuelo.destino}</span></p>
+                                    <p><strong>Destino:</strong> <span>{vuelo.origen}</span></p>
+                                    <p><strong>Fecha vuelta:</strong> <span>{vuelo.fechaVuelta}</span></p>
+                                    <p><strong>Hora vuelta:</strong> <span>{vuelo.horaVuelta}</span></p>
                                 </div>
                             )}
                             
                             <hr />
                             <p>
                                 <strong>Total pagado:</strong>
-                                <span id="precioTotalTxt">{fmtUSD.format(vuelo.precioTotal)}</span>
+                                <span>{fmtUSD.format(vuelo.precioTotal)}</span>
                             </p>
                         </div>
 

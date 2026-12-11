@@ -17,15 +17,6 @@
   color: var(--blanco);
 }
 
-.logo3 {
-  img {
-    width: 200px;
-    height: auto;
-    object-fit: contain;
-    display: block;
-  }
-}
-
 .tarjeta-pasaje {
   position: relative;
   background: rgba(255, 255, 255, 0.9);
@@ -53,11 +44,6 @@
     font-family: "SUSE Mono", monospace;
     color: #333;
   }
-}
-
-.logo-empresa {
-  width: 80px;
-  height: auto;
 }
 
 .pasaje-info {

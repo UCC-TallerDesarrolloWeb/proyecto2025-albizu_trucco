@@ -107,8 +107,8 @@ function FlightResultsPage() {
                 </div>
                </header>
 
-            <main className="container" id="resultados">
-                <div className="info-vuelo" id="info-vuelo">
+            <main className="container">
+                <div className="info-vuelo">
                     {renderFlightInfo()}
                     <hr />
                 </div>
